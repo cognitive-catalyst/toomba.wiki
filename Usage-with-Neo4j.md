@@ -6,7 +6,7 @@ Toomba creates `Concept`, `Keyword`, `Entity`, `Taxonomy`, `CIConcept` (ConceptI
 
 Nothing is required to set beforehand since you don't need to predefine any types in neo. We recommend setting indexes and unique constraints on all of the toomba types on the `id` field to prevent duplicates and increase toombatization speed (most of the transactions are `MERGE` statements). 
 
-![schema](https://github.ibm.com/watson-prototypes/toomba/blob/master/pictures/schema.png)
+![schema](https://github.com/cognitive-catalyst/toomba/blob/master/pictures/schema.png)
 
 ### Ingestion
 
